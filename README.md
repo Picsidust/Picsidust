@@ -1,6 +1,6 @@
 # Hi 👋 I'm Akansha Dharmraj Yadav
 
-🎓 6th Semester Electronics & Communication Engineering Student
+🎓 7th Semester Electronics & Communication Engineering Student
 
 My interests revolve around computer architecture, signal processing, and low-level systems programming. I like digging into topics like processor pipelines, memory systems, and operating systems to understand how software interacts directly with hardware.
 
